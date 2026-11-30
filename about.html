@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 · AI 안전 영상 아카이브</title>
+<meta name="description" content="AI 안전·보안·거버넌스를 다룬 유튜브 영상을 채널 규모·조회수·길이·언어로 골라 보는 아카이브">
+<meta property="og:title" content="소개 · AI 안전 영상 아카이브">
+<meta property="og:description" content="AI 안전·보안·거버넌스를 다룬 유튜브 영상을 채널 규모·조회수·길이·언어로 골라 보는 아카이브">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://songkyungho.github.io/ai-safety-videos/about.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f4f2eb'/><path d='M12 9 L23.5 16 L12 23 L12 9' stroke='%23b3412f' stroke-width='3.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  color-scheme: light;
+  --ink: #243044; --ink-muted: #3a4658; --text-muted: #5c6670;
+  --text-primary: #243044; --text-secondary: #3a4658;
+  --plane: #f4f2eb; --surface-1: #fffcf6; --surface-2: #f7f4ec; --surface-pearl: #fffcf6;
+  --hairline: #ddd6c8; --border: #ddd6c8; --gridline: #ebe6da; --baseline: #ddd6c8;
+  --accent: #c45c48; --accent-focus: #6a3030;
+  --navy: #6a3030; --navy-2: #7e3f3c; --gold: #e8ad5c; --gold-strong: #f0bf76;
+  --on-navy: #f4f2eb; --on-navy-muted: #e6cfc9; --sage: #3f5340; --on-dark: #f4f2eb;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 16px; overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--plane);
+  color: var(--ink);
+  font-family: "IBM Plex Sans KR", "IBM Plex Sans", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: clip;
+}
+a { color: var(--sage); }
+a:hover { color: var(--accent); }
+.viz-root { min-height: 100vh; background: var(--plane); color: var(--ink); overflow-x: clip; }
+.global-nav {
+  position: sticky; top: 0; z-index: 40;
+  background: var(--navy); color: var(--on-navy); height: 40px;
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+}
+.global-nav-inner {
+  max-width: 980px; margin: 0 auto; height: 40px; padding: 0 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  font-size: 0.78rem; font-weight: 500; letter-spacing: -0.02em;
+  min-width: 0; width: 100%;
+}
+.global-nav-left, .global-nav-right {
+  display: flex; align-items: center; gap: 16px; flex-shrink: 0;
+}
+.global-nav a, .global-nav .nav-current {
+  color: var(--on-navy); text-decoration: none; white-space: nowrap;
+}
+.global-nav a { opacity: 0.78; }
+.global-nav a:hover { opacity: 1; color: var(--gold); }
+.global-nav .nav-current { opacity: 1; font-weight: 650; }
+header.page-head {
+  background: linear-gradient(165deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: var(--on-navy);
+}
+.page-head-inner {
+  max-width: 980px; margin: 0 auto; padding: 30px 20px 22px;
+}
+header.page-head h1 {
+  font-size: 1.6rem; margin: 0 0 4px; font-weight: 700; letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+header.page-head .title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 4px; }
+header.page-head .title-row h1 { margin: 0; }
+a.cta-btn { display: inline-block; background: var(--gold); color: var(--navy); text-decoration: none;
+  padding: 2px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; }
+a.cta-btn:hover { background: var(--gold-strong); color: var(--navy); }
+header.page-head .tagline {
+  margin: 0; font-size: 0.95rem; color: var(--on-navy-muted); line-height: 1.55;
+  max-width: 48em;
+}
+header.page-head .tagline a {
+  color: var(--on-navy-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+header.page-head .tagline a:hover { color: var(--gold); }
+.list-search.omni-wrap {
+  position: relative; margin: 14px 0 18px; max-width: 100%;
+}
+.omni-wrap input {
+  width: 100%; height: 40px;
+  border: 1px solid var(--hairline);
+  background: var(--surface-1);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  letter-spacing: -0.02em;
+}
+.omni-wrap input::placeholder { color: var(--text-muted); }
+.omni-wrap input:focus {
+  outline: 2px solid var(--navy);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+.omni-results {
+  position: absolute; z-index: 40; left: 0; right: 0; top: calc(100% + 6px);
+  background: var(--surface-1); border: 1px solid var(--hairline); border-radius: 12px;
+  max-height: 420px; overflow: auto;
+  box-shadow: 0 8px 28px color-mix(in srgb, var(--ink) 10%, transparent);
+}
+.omni-results.hidden { display: none; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 18px 20px 48px; }
+.site-footer {
+  background: linear-gradient(165deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: var(--on-navy-muted);
+}
+.footer-inner {
+  max-width: 980px; margin: 0 auto; padding: 28px 20px 32px;
+  font-size: 0.78rem; text-align: center; line-height: 1.8;
+}
+.site-footer a { color: var(--on-navy-muted); }
+.site-footer a:hover { color: var(--gold); }
+.org-flag { font-style: normal; font-size: 1.05em; line-height: 1; margin-right: 4px; }
+
+.stats-line { margin: 4px 0 0; font-size: .85rem; color: var(--text-muted); }
+.stats-line b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.filters { border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); margin: 0 0 14px; }
+.filter-toolbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--gridline); }
+.filter-toolbar:last-child { border-bottom: 0; }
+.filter-label { flex: 0 0 auto; min-width: 4.6em; margin-right: 4px; font-size: .75rem; font-weight: 700; color: var(--text-muted); white-space: nowrap; }
+button.filter-chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--hairline); background: transparent;
+  color: var(--ink-muted); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: .75rem; line-height: 1.35; cursor: pointer; white-space: nowrap; }
+button.filter-chip:hover { color: var(--ink); border-color: var(--text-muted); }
+button.filter-chip .n { font-variant-numeric: tabular-nums; color: var(--text-muted); }
+button.filter-chip.active { border-color: var(--navy); color: var(--navy); font-weight: 600; background: color-mix(in srgb, var(--gold) 22%, var(--surface-1)); }
+.result-bar { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 12px; font-size: .82rem; color: var(--text-muted); flex-wrap: wrap; }
+.result-bar b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.vcard { background: var(--surface-1); border: 1px solid var(--hairline); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.vcard:hover { border-color: var(--text-muted); }
+.thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--surface-2); overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb .dur { position: absolute; right: 8px; bottom: 8px; background: rgba(20, 20, 24, .82); color: #fff; font-size: .72rem; font-weight: 600;
+  padding: 1px 6px; border-radius: 5px; font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+.thumb .mark { position: absolute; left: 8px; top: 8px; background: var(--gold); color: var(--navy); font-size: .68rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
+.vbody { padding: 10px 14px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.vbody h3 { margin: 0; font-size: .96rem; line-height: 1.45; font-weight: 650; letter-spacing: -.02em;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.vbody h3 a { color: var(--ink); text-decoration: none; }
+.vbody h3 a:hover { color: var(--accent); }
+.vmeta { font-size: .76rem; color: var(--text-muted); line-height: 1.5; }
+.vmeta .ch { color: var(--ink-muted); font-weight: 600; }
+.vintro { margin: 2px 0 0; font-size: .85rem; line-height: 1.55; color: var(--ink-muted); }
+.more-wrap { text-align: center; margin: 22px 0 0; }
+button.more { font: inherit; font-size: .88rem; border: 1px solid var(--hairline); background: var(--surface-1); color: var(--ink); border-radius: 999px; padding: 6px 22px; cursor: pointer; }
+button.more:hover { border-color: var(--navy); color: var(--navy); }
+.empty { padding: 40px 0; text-align: center; color: var(--text-muted); }
+.prose { max-width: 46em; } .prose h2 { font-size: 1.15rem; margin: 28px 0 8px; } .prose li { margin: 4px 0; }
+.prose table { border-collapse: collapse; font-size: .9rem; margin: 8px 0; } .prose td, .prose th { border-bottom: 1px solid var(--hairline); padding: 5px 12px 5px 0; text-align: left; }
+.prose td.n { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } .filter-label { min-width: 100%; } }
+
+</style>
+</head>
+<body>
+<div class="viz-root">
+<nav class="global-nav" aria-label="사이트"><div class="global-nav-inner"><div class="global-nav-left"><a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener noreferrer">AI 안전 다이제스트</a><a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener noreferrer">AI 안전 라이브러리</a><a href="https://songkyungho.github.io/ai-safety-research/" target="_blank" rel="noopener noreferrer">AI 안전 연구</a><a href="https://songkyungho.github.io/ai-safety-glossary/" target="_blank" rel="noopener noreferrer">AI 안전 용어집</a><a href="https://songkyungho.github.io/ai-safety-board/" target="_blank" rel="noopener noreferrer">AI 안전 알림판</a><a class="nav-current" href="index.html">AI 안전 영상 아카이브</a></div><div class="global-nav-right"><a href="index.html">영상</a><span class="nav-current">소개</span></div></div></nav>
+<header class="page-head"><div class="page-head-inner"><div class="title-row"><h1>소개</h1><a class="cta-btn" href="index.html">← AI 안전 영상 아카이브</a></div></div></header>
+<main class="wrap">
+<div class="prose">
+<p>AI 안전·보안·거버넌스를 다룬 유튜브 영상을 모은 곳입니다. 강연, 대담, 의회 청문회, 연구 해설, 뉴스 리포트처럼 기사와 논문으로는 담기지 않는 자료를
+채널 규모·조회수·길이·언어로 골라 볼 수 있게 했습니다. 영상 자체는 유튜브에서 재생되며, 이 사이트는 목록과 한국어 한 줄 소개만 둡니다.</p>
+
+<h2>어떻게 모으나</h2>
+<ul>
+<li>매일 한 번, AI 안전을 직접 가리키는 검색어(한국어·영어)와 지켜보는 채널(기관·연구자)의 새 업로드에서 영상을 찾습니다.</li>
+<li>4분이 안 되는 영상, 쇼츠, 구독자가 아주 적은 채널(키워드 검색으로만 걸린 것)은 먼저 뺍니다.</li>
+<li>남은 영상은 제목과 설명문으로 관련성을 판정하고(LLM), 남긴 영상에 한국어 한 줄 소개를 붙입니다. 소개는 제목·설명문에 있는 내용만 옮깁니다.</li>
+<li>같은 영상의 새 소식은 <a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener">AI 안전 다이제스트</a>의 유튜브 칸에도 일주일 동안 실립니다.</li>
+</ul>
+
+<h2>채널 규모</h2>
+<p>구독자 수는 처음 찾을 때 받은 값이라 지금과 다를 수 있습니다. 조회수도 마찬가지입니다.</p>
+<table><tbody><tr><td>구독 100만 이상</td><td class="n">333</td></tr><tr><td>10만~100만</td><td class="n">243</td></tr><tr><td>1만~10만</td><td class="n">144</td></tr><tr><td>1만 미만</td><td class="n">85</td></tr><tr><td>알 수 없음</td><td class="n">3</td></tr></tbody></table>
+
+<h2>읽을 때 주의할 점</h2>
+<ul>
+<li>조회수와 구독자 수는 화제성의 지표일 뿐 내용의 정확성을 보증하지 않습니다.</li>
+<li>판정은 제목과 설명문만 보고 하므로, 내용이 기대와 다르거나 관련이 약한 영상이 섞일 수 있습니다. 오류는 아래 메일로 알려 주세요.</li>
+<li>"지켜보는 채널"은 AI 안전 연구기관·기업·연구자 등 꾸준히 확인하는 채널입니다. 추천이나 보증의 뜻은 아닙니다.</li>
+</ul>
+
+<h2>함께 보는 곳</h2>
+<ul>
+<li><a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener">AI 안전 다이제스트</a> — 매일의 AI 안전 뉴스·동향</li>
+<li><a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener">AI 안전 라이브러리</a> — 법·정책·표준 문서</li>
+<li><a href="https://songkyungho.github.io/ai-safety-research/" target="_blank" rel="noopener">AI 안전 연구</a> — 연구 논문·벤치마크·연구 해설</li>
+<li><a href="https://songkyungho.github.io/ai-safety-glossary/" target="_blank" rel="noopener">AI 안전 용어집</a> — 용어와 정의</li>
+<li><a href="https://songkyungho.github.io/ai-safety-board/" target="_blank" rel="noopener">AI 안전 알림판</a> — 행사·학회·교육·채용·펀딩과 국내 공고</li>
+</ul>
+<p class="stats-line">마지막 갱신 2026-11-30 11:10 (UTC)</p>
+</div>
+</main>
+<footer class="site-footer"><div class="footer-inner">만든 사람: 인공지능안전연구소 <a href="https://songkyungho.github.io" target="_blank" rel="noopener">송경호</a> · 문의/오류제보: <a href="mailto:songkyungho@etri.re.kr">songkyungho@etri.re.kr</a><br>
+영상 정보: YouTube Data API</div></footer>
+</div>
+
+</body>
+</html>
