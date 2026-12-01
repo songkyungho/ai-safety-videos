@@ -166,6 +166,22 @@ button.filter-chip.topic-chip { color: var(--topic); border-color: color-mix(in 
   background: color-mix(in srgb, var(--topic) 12%, var(--surface-1)); font-weight: 600; }
 button.filter-chip.topic-chip .n { color: color-mix(in srgb, var(--topic) 65%, var(--text-muted)); }
 button.filter-chip.topic-chip.active { border-color: var(--topic); color: var(--topic); box-shadow: inset 0 0 0 1px var(--topic); }
+.kind-badge { display: inline-block; margin-right: 5px; padding: 0 6px; border-radius: 4px; font-size: .68rem; font-weight: 700; vertical-align: 1px;
+  color: var(--kind); background: color-mix(in srgb, var(--kind) 13%, var(--surface-1)); border: 1px solid color-mix(in srgb, var(--kind) 30%, var(--hairline)); }
+button.filter-chip.kind-chip { color: var(--kind); border-color: color-mix(in srgb, var(--kind) 32%, var(--hairline)); background: color-mix(in srgb, var(--kind) 10%, var(--surface-1)); font-weight: 600; }
+button.filter-chip.kind-chip.active { border-color: var(--kind); box-shadow: inset 0 0 0 1px var(--kind); }
+[data-kind="lab"] { --kind: #8a5a18; }
+[data-kind="public"] { --kind: #3f5340; }
+[data-kind="civil_society"] { --kind: #a16207; }
+[data-kind="industry"] { --kind: #c2410c; }
+[data-kind="media"] { --kind: #0f766e; }
+[data-kind="creator"] { --kind: #5b5b66; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) [data-kind="lab"] { --kind: #f3b84f; } :root:not([data-theme="light"]) [data-kind="public"] { --kind: #9bb396; }
+  :root:not([data-theme="light"]) [data-kind="civil_society"] { --kind: #fbbf24; } :root:not([data-theme="light"]) [data-kind="industry"] { --kind: #fdba8c; }
+  :root:not([data-theme="light"]) [data-kind="media"] { --kind: #5eead4; } :root:not([data-theme="light"]) [data-kind="creator"] { --kind: #b4b4c0; } }
+:root[data-theme="dark"] [data-kind="lab"] { --kind: #f3b84f; } :root[data-theme="dark"] [data-kind="public"] { --kind: #9bb396; }
+:root[data-theme="dark"] [data-kind="civil_society"] { --kind: #fbbf24; } :root[data-theme="dark"] [data-kind="industry"] { --kind: #fdba8c; }
+:root[data-theme="dark"] [data-kind="media"] { --kind: #5eead4; } :root[data-theme="dark"] [data-kind="creator"] { --kind: #b4b4c0; }
 .vintro { margin: 2px 0 0; font-size: .85rem; line-height: 1.55; color: var(--ink-muted); }
 .more-wrap { text-align: center; margin: 22px 0 0; }
 button.more { font: inherit; font-size: .88rem; border: 1px solid var(--hairline); background: var(--surface-1); color: var(--ink); border-radius: 999px; padding: 6px 22px; cursor: pointer; }
@@ -192,13 +208,15 @@ button.more:hover { border-color: var(--navy); color: var(--navy); }
 <li>매일 한 번, AI 안전을 직접 가리키는 검색어(한국어·영어)와 지켜보는 채널(기관·연구자)의 새 업로드에서 영상을 찾습니다.</li>
 <li>4분이 안 되는 영상, 쇼츠, 구독자가 아주 적은 채널(키워드 검색으로만 걸린 것)은 먼저 뺍니다.</li>
 <li>남은 영상은 제목과 설명문으로 관련성을 판정하고(LLM), 남긴 영상에 한국어 한 줄 소개를 붙입니다. 소개는 제목·설명문에 있는 내용만 옮깁니다.</li>
+<li>지정한 채널(프론티어 랩·연구기관·정부·국회 등)은 업로드 이력 전체를 보고, 프론티어 랩 공식 채널은 판정 기준을 따로 둡니다. 안전·정렬·평가 연구, 시스템 카드, 위협 보고, 정책 발표는 남기고 제품 사용법·고객 사례·홍보는 뺍니다.</li>
+<li>채널마다 운영 주체를 "채널 유형"으로 표시합니다. <a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener">AI 안전 라이브러리</a>의 발행 주체 구분을 따르고, 영상에만 있는 언론·방송과 개인·해설을 더했습니다. 지정 채널은 직접 정하고, 나머지는 채널 이름과 소개를 보고 LLM이 고릅니다.</li>
 <li>제목에 한글이 없는 영상은 제목을 한국어로 옮기고 원제를 아래에 함께 적습니다. 번역은 시리즈의 승인 용어(<a href="https://songkyungho.github.io/ai-safety-glossary/" target="_blank" rel="noopener">AI 안전 용어집</a>)를 따릅니다.</li>
 <li>주제 라벨은 <a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener">AI 안전 다이제스트</a>·<a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener">AI 안전 라이브러리</a>와 같은 분류표와 키워드 규칙으로 붙입니다(제목·한국어 제목·소개·설명문 앞부분). 한 영상에 여러 주제가 붙을 수 있고, 어느 주제에도 걸리지 않는 영상도 있습니다.</li>
 </ul>
 
 <h2>채널 규모</h2>
 <p>구독자 수는 처음 찾을 때 받은 값이라 지금과 다를 수 있습니다. 조회수도 마찬가지입니다.</p>
-<table><tbody><tr><td>구독 100만 이상</td><td class="n">333</td></tr><tr><td>10만~100만</td><td class="n">243</td></tr><tr><td>1만~10만</td><td class="n">144</td></tr><tr><td>1만 미만</td><td class="n">85</td></tr><tr><td>알 수 없음</td><td class="n">3</td></tr></tbody></table>
+<table><tbody><tr><td>구독 100만 이상</td><td class="n">371</td></tr><tr><td>10만~100만</td><td class="n">651</td></tr><tr><td>1만~10만</td><td class="n">622</td></tr><tr><td>1만 미만</td><td class="n">183</td></tr><tr><td>알 수 없음</td><td class="n">222</td></tr></tbody></table>
 
 <h2>읽을 때 주의할 점</h2>
 <ul>
