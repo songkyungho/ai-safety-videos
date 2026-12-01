@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>소개 · AI 안전 영상 아카이브</title>
-<meta name="description" content="AI 안전·보안·거버넌스를 다룬 유튜브 영상을 채널 규모·조회수·길이·언어로 골라 보는 아카이브">
+<meta name="description" content="AI 안전을 다룬 유튜브 영상을 골라 보는 아카이브">
 <meta property="og:title" content="소개 · AI 안전 영상 아카이브">
-<meta property="og:description" content="AI 안전·보안·거버넌스를 다룬 유튜브 영상을 채널 규모·조회수·길이·언어로 골라 보는 아카이브">
+<meta property="og:description" content="AI 안전을 다룬 유튜브 영상을 골라 보는 아카이브">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://songkyungho.github.io/ai-safety-videos/about.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f4f2eb'/><path d='M12 9 L23.5 16 L12 23 L12 9' stroke='%23b3412f' stroke-width='3.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
@@ -151,7 +151,6 @@ button.filter-chip.active { border-color: var(--navy); color: var(--navy); font-
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .thumb .dur { position: absolute; right: 8px; bottom: 8px; background: rgba(20, 20, 24, .82); color: #fff; font-size: .72rem; font-weight: 600;
   padding: 1px 6px; border-radius: 5px; font-variant-numeric: tabular-nums; letter-spacing: .01em; }
-.thumb .mark { position: absolute; left: 8px; top: 8px; background: var(--gold); color: var(--navy); font-size: .68rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; }
 .vbody { padding: 10px 14px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .vbody h3 { margin: 0; font-size: .96rem; line-height: 1.45; font-weight: 650; letter-spacing: -.02em;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -159,6 +158,14 @@ button.filter-chip.active { border-color: var(--navy); color: var(--navy); font-
 .vbody h3 a:hover { color: var(--accent); }
 .vmeta { font-size: .76rem; color: var(--text-muted); line-height: 1.5; }
 .vmeta .ch { color: var(--ink-muted); font-weight: 600; }
+.vorig { margin: 0; font-size: .74rem; line-height: 1.45; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.vtags { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0 0; }
+.topic-tag { display: inline-flex; align-items: center; gap: 3px; border-radius: 999px; padding: 1px 7px; font-size: .7rem; font-weight: 600; cursor: pointer;
+  color: var(--topic); border: 1px solid color-mix(in srgb, var(--topic) 35%, var(--hairline)); background: color-mix(in srgb, var(--topic) 12%, var(--surface-1)); }
+button.filter-chip.topic-chip { color: var(--topic); border-color: color-mix(in srgb, var(--topic) 32%, var(--hairline));
+  background: color-mix(in srgb, var(--topic) 12%, var(--surface-1)); font-weight: 600; }
+button.filter-chip.topic-chip .n { color: color-mix(in srgb, var(--topic) 65%, var(--text-muted)); }
+button.filter-chip.topic-chip.active { border-color: var(--topic); color: var(--topic); box-shadow: inset 0 0 0 1px var(--topic); }
 .vintro { margin: 2px 0 0; font-size: .85rem; line-height: 1.55; color: var(--ink-muted); }
 .more-wrap { text-align: center; margin: 22px 0 0; }
 button.more { font: inherit; font-size: .88rem; border: 1px solid var(--hairline); background: var(--surface-1); color: var(--ink); border-radius: 999px; padding: 6px 22px; cursor: pointer; }
@@ -177,15 +184,16 @@ button.more:hover { border-color: var(--navy); color: var(--navy); }
 <header class="page-head"><div class="page-head-inner"><div class="title-row"><h1>소개</h1><a class="cta-btn" href="index.html">← AI 안전 영상 아카이브</a></div></div></header>
 <main class="wrap">
 <div class="prose">
-<p>AI 안전·보안·거버넌스를 다룬 유튜브 영상을 모은 곳입니다. 강연, 대담, 의회 청문회, 연구 해설, 뉴스 리포트처럼 기사와 논문으로는 담기지 않는 자료를
-채널 규모·조회수·길이·언어로 골라 볼 수 있게 했습니다. 영상 자체는 유튜브에서 재생되며, 이 사이트는 목록과 한국어 한 줄 소개만 둡니다.</p>
+<p>AI 안전을 다룬 유튜브 영상을 골라 보는 아카이브입니다. 강연, 대담, 의회 청문회, 연구 해설, 뉴스 리포트처럼 기사와 논문으로는 담기지 않는 자료를
+주제·언어·채널 규모·길이로 골라 보고, 최신순이나 조회수순으로 늘어놓을 수 있게 했습니다. 영상 자체는 유튜브에서 재생되며, 이 사이트는 목록과 한국어 제목·한 줄 소개만 둡니다.</p>
 
 <h2>어떻게 모으나</h2>
 <ul>
 <li>매일 한 번, AI 안전을 직접 가리키는 검색어(한국어·영어)와 지켜보는 채널(기관·연구자)의 새 업로드에서 영상을 찾습니다.</li>
 <li>4분이 안 되는 영상, 쇼츠, 구독자가 아주 적은 채널(키워드 검색으로만 걸린 것)은 먼저 뺍니다.</li>
 <li>남은 영상은 제목과 설명문으로 관련성을 판정하고(LLM), 남긴 영상에 한국어 한 줄 소개를 붙입니다. 소개는 제목·설명문에 있는 내용만 옮깁니다.</li>
-<li>같은 영상의 새 소식은 <a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener">AI 안전 다이제스트</a>의 유튜브 칸에도 일주일 동안 실립니다.</li>
+<li>제목에 한글이 없는 영상은 제목을 한국어로 옮기고 원제를 아래에 함께 적습니다. 번역은 시리즈의 승인 용어(<a href="https://songkyungho.github.io/ai-safety-glossary/" target="_blank" rel="noopener">AI 안전 용어집</a>)를 따릅니다.</li>
+<li>주제 라벨은 <a href="https://songkyungho.github.io/ai-safety-digest/" target="_blank" rel="noopener">AI 안전 다이제스트</a>·<a href="https://songkyungho.github.io/ai-safety-library/" target="_blank" rel="noopener">AI 안전 라이브러리</a>와 같은 분류표와 키워드 규칙으로 붙입니다(제목·한국어 제목·소개·설명문 앞부분). 한 영상에 여러 주제가 붙을 수 있고, 어느 주제에도 걸리지 않는 영상도 있습니다.</li>
 </ul>
 
 <h2>채널 규모</h2>
@@ -196,7 +204,7 @@ button.more:hover { border-color: var(--navy); color: var(--navy); }
 <ul>
 <li>조회수와 구독자 수는 화제성의 지표일 뿐 내용의 정확성을 보증하지 않습니다.</li>
 <li>판정은 제목과 설명문만 보고 하므로, 내용이 기대와 다르거나 관련이 약한 영상이 섞일 수 있습니다. 오류는 아래 메일로 알려 주세요.</li>
-<li>"지켜보는 채널"은 AI 안전 연구기관·기업·연구자 등 꾸준히 확인하는 채널입니다. 추천이나 보증의 뜻은 아닙니다.</li>
+<li>한국어 제목은 기계 번역이라 원제의 뉘앙스와 다를 수 있습니다. 인용할 때는 원제를 쓰세요.</li>
 </ul>
 
 <h2>함께 보는 곳</h2>
